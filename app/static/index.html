@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Service Health</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/dashboard.js"></script>
+</head>
+<body>
+  <header><span class="brand"><span aria-hidden="true">◈</span> Cloud Service Health</span></header>
+  <main>
+    <div class="heading"><div><h1>Service health</h1><p>Review current health and 30-minute incident risk.</p></div>
+      <button id="refresh" hidden>Refresh</button></div>
+    <form id="unlock" class="panel">
+      <label for="key">Dashboard key</label>
+      <div class="input-row"><input id="key" type="password" required autocomplete="off"><button>Open dashboard</button></div>
+    </form>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <section id="services" aria-label="Services"></section>
+    <nav id="pager" aria-label="Service pages" hidden><button id="previous">Previous</button><button id="next">Next</button></nav>
+    <section id="history" aria-label="Telemetry history" hidden></section>
+  </main>
+</body>
+</html>
