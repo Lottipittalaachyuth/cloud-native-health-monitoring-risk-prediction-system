@@ -1,4 +1,4 @@
-# Cloud-Native Health Monitoring & Risk Prediction System
+# Service Health Monitoring & Incident Risk Prediction
 
 An internal service-health dashboard. It ingests timestamped request count, error count, P95 latency, and CPU utilization. Operators can inspect health state, recent telemetry, and a 30-minute incident-risk estimate. Ingestion and dashboard access use separate bearer keys.
 
